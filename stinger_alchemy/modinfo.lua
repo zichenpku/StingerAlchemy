@@ -1,0 +1,13 @@
+name = "蜂刺炼金术 | Stinger Alchemy"
+description = "两根蜂刺重组成蜂蜜。蜂刺头盔与盔甲可避开杀人蜂并在受击时反刺。蜂刺枪可反复装填 10 发麻醉蜂刺。"
+author = "WhiteSatan"
+version = "0.2.1"
+forumthread = ""
+api_version = 6
+dont_starve_compatible = true
+reign_of_giants_compatible = true
+shipwrecked_compatible = true
+hamlet_compatible = true
+dst_compatible = false
+icon_atlas = "images/inventoryimages/ws_honey_recomposer.xml"
+icon = "ws_honey_recomposer.tex"
